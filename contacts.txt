@@ -1,0 +1,10 @@
+#10
+AB deviliers,6654458855,abd17@rcb.com
+Sachin Tendulkar,9343635383,sachinpaji@gmail.com
+John Cena,6008334444,cena@gmail.com
+Virat Kohli,9905501685,kohli@rcb.com
+Smirti Mandhana,8717663452,mandhana@rcb.com
+Narendra Modi,8863257861,naren@gov.com
+Rohit Sharma,8899445577,rohit@gmail.com
+Donald Trumph,8794526315,trumph@gmail.com
+Rahul,9955995599,hki@gmail.com
